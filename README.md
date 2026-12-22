@@ -106,6 +106,10 @@ The KiCad files are in this folder. U3 must be the **STM32C071G8U6**, not the si
 
 To make a new one after changing the board, run the Interactive HTML BOM plugin in the KiCad PCB editor. It reads its settings from `ibom.config.ini` and writes to `bom/ibom.html`.
 
+### Known issue: rim LED ground
+
+The six LEDs around the rim of the head (U5 to U10) get their ground through one thin trace on the back of the board. On two boards it seems to have failed next to the USB connector: the rim LEDs showed wrong colours, or the whole head stopped following the pattern. [`known-issues/`](known-issues/README.md) has the symptoms, how to check a board, and a repair.
+
 ## License
 
 MIT, with one added condition: the files may not be used to train or fine-tune AI or machine learning models, or be put in a dataset for that, without written permission. See [LICENSE](LICENSE).
